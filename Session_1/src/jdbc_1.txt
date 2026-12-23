@@ -1,0 +1,21 @@
+
+USE gym_db;
+
+
+
+SELECT DATABASE();
+
+
+
+SHOW TABLES;
+
+DESC members;
+
+
+SELECT * FROM members;
+
+
+SELECT COUNT(*) FROM members;
+
+
+USE gym_dbx;

@@ -1,0 +1,15 @@
+16. Print numbers from 1 to 100.
+17. Print even numbers from 1 to 100.
+18. Print odd numbers from 1 to 100.
+19. Print multiplication table of any number.
+20. Find sum of first N natural numbers.
+21. Find factorial of a number.
+22. Reverse a number.
+23. Count digits in a number.
+24. Find sum of digits of a number.
+25. Check palindrome number.
+26. Check Armstrong number.
+27. Check prime number.
+28. Print prime numbers from 1 to 100.
+29. Print Fibonacci series.
+30. Find GCD of two numbers.

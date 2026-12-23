@@ -1,0 +1,32 @@
+
+
+CREATE DATABASE gym_db;
+
+
+USE gym_db;
+
+
+CREATE TABLE members (
+    member_id INT PRIMARY KEY AUTO_INCREMENT,
+    full_name VARCHAR(60) NOT NULL,
+    city VARCHAR(30),
+    plan VARCHAR(20),
+    monthly_fee DECIMAL(8,2)
+);
+
+
+INSERT INTO members
+(full_name, city, plan, monthly_fee)
+VALUES
+('Rahul Sharma', 'Surat', 'Gold', 1500.00),
+('Amit Patel', 'Surat', 'Silver', 1000.00),
+('Manoj Behera', 'Surat', 'Premium', 2500.00);
+
+
+SELECT DATABASE();
+
+
+SELECT * FROM members;
+
+
+DESC members;

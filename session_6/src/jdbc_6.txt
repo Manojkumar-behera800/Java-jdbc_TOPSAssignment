@@ -1,0 +1,52 @@
+
+
+
+CREATE DATABASE IF NOT EXISTS library_db;
+
+USE library_db;
+
+
+
+DROP TABLE IF EXISTS books;
+
+
+CREATE TABLE books (
+    book_id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(80),
+    author VARCHAR(50),
+    category VARCHAR(30),
+    copies_available INT
+);
+
+
+
+INSERT INTO books
+(title, author, category, copies_available)
+VALUES
+('Java Programming Basics', 'James Gosling', 'Technology', 5),
+('The Hidden Universe', 'Arun Mehta', 'Science', 3),
+('Ocean of Stars', 'Riya Sharma', 'Poetry', 0),
+('Physics Made Simple', 'Robert Clark', 'Science', 4),
+('Learning MySQL', 'David Miller', 'Technology', 2),
+('Beautiful Poems', 'Anita Roy', 'Poetry', 1),
+('Space and Galaxies', 'John Smith', 'Science', 5),
+('Web Development Guide', 'Michael Brown', 'Technology', 0),
+('Nature and Life', 'Priya Patel', 'Nature', 3),
+('The Silent River', 'Rahul Verma', 'Poetry', 2);
+
+
+
+SELECT * FROM books;
+
+-- Check table structure
+
+DESC books;
+ Check categories
+
+SELECT DISTINCT category FROM books;
+
+
+
+SELECT COUNT(*) FROM books;
+
+

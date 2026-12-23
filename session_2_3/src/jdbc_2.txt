@@ -1,0 +1,70 @@
+
+CREATE DATABASE IF NOT EXISTS gym_db;
+
+
+USE gym_db;
+
+
+
+DROP TABLE IF EXISTS members;
+
+CREATE TABLE members (
+    member_id INT PRIMARY KEY AUTO_INCREMENT,
+    full_name VARCHAR(60),
+    city VARCHAR(30),
+    plan VARCHAR(10),
+    monthly_fee DECIMAL(8,2),
+    status VARCHAR(10) DEFAULT 'ACTIVE'
+);
+
+
+INSERT INTO members
+(full_name, city, plan, monthly_fee, status)
+VALUES
+('Rahul Sharma', 'Surat', 'GOLD', 1500, 'ACTIVE'),
+('Amit Patel', 'Surat', 'SILVER', 1000, 'ACTIVE'),
+('Priya Singh', 'Ahmedabad', 'GOLD', 2000, 'ACTIVE'),
+('Rohit Kumar', 'Surat', 'PREMIUM', 2500, 'ACTIVE'),
+('Neha Verma', 'Mumbai', 'SILVER', 1200, 'ACTIVE'),
+('Vikas Yadav', 'Rajkot', 'GOLD', 1800, 'ACTIVE'),
+('Pooja Mehta', 'Vadodara', 'PREMIUM', 3000, 'ACTIVE'),
+('Sandeep Das', 'Surat', 'SILVER', 900, 'ACTIVE'),
+('Anjali Roy', 'Mumbai', 'GOLD', 1700, 'ACTIVE'),
+('Karan Joshi', 'Ahmedabad', 'SILVER', 1100, 'ACTIVE');
+
+
+SELECT * FROM members;
+
+
+Check Table Structure
+
+DESC members;
+
+
+Check Total Members
+
+SELECT COUNT(*) FROM members;
+
+
+Check Database Name
+
+SELECT DATABASE();
+
+
+ Check Active Members
+
+SELECT * FROM members
+WHERE status = 'ACTIVE';
+
+
+ Check Members by City
+
+SELECT * FROM members
+WHERE city = 'Surat';
+
+
+ Check Connection Database
+
+SELECT DATABASE();
+
+
